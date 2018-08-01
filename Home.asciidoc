@@ -1,1 +1,4 @@
 Welcome to the https://github.com/Cristie/Core[Core] Wiki.
+
+
+Copyright(c) Christine Sindelar. All Rights Reserved.
